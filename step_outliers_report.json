@@ -1,0 +1,78 @@
+[
+  {
+    "scene": "cycling",
+    "frames": 150,
+    "metric_scale": 23.57415008544922,
+    "mean_step_m": 47.6066,
+    "std_step_m": 19.0835,
+    "median_step_m": 45.879,
+    "max_abs_accel_m": 50.3908,
+    "jump_count": 0,
+    "jumps": []
+  },
+  {
+    "scene": "kart",
+    "frames": 150,
+    "metric_scale": 10.05781364440918,
+    "mean_step_m": 21.6641,
+    "std_step_m": 3.8862,
+    "median_step_m": 21.7821,
+    "max_abs_accel_m": 24.6697,
+    "jump_count": 0,
+    "jumps": []
+  },
+  {
+    "scene": "quickstart",
+    "frames": 150,
+    "metric_scale": 7.435789585113525,
+    "mean_step_m": 0.4304,
+    "std_step_m": 0.4003,
+    "median_step_m": 0.314,
+    "max_abs_accel_m": 2.4978,
+    "jump_count": 7,
+    "jumps": [
+      {
+        "from_frame": 4,
+        "to_frame": 5,
+        "step_m": 1.2484,
+        "ratio_to_mean": 2.9
+      },
+      {
+        "from_frame": 95,
+        "to_frame": 96,
+        "step_m": 2.1741,
+        "ratio_to_mean": 5.05
+      },
+      {
+        "from_frame": 96,
+        "to_frame": 97,
+        "step_m": 3.1871,
+        "ratio_to_mean": 7.41
+      },
+      {
+        "from_frame": 98,
+        "to_frame": 99,
+        "step_m": 1.2186,
+        "ratio_to_mean": 2.83
+      },
+      {
+        "from_frame": 100,
+        "to_frame": 101,
+        "step_m": 1.9674,
+        "ratio_to_mean": 4.57
+      },
+      {
+        "from_frame": 101,
+        "to_frame": 102,
+        "step_m": 1.3141,
+        "ratio_to_mean": 3.05
+      },
+      {
+        "from_frame": 102,
+        "to_frame": 103,
+        "step_m": 1.3602,
+        "ratio_to_mean": 3.16
+      }
+    ]
+  }
+]
